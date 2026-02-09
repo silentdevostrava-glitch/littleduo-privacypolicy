@@ -1,0 +1,2 @@
+# littleduo-privacypolicy
+privacypolicy
